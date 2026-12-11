@@ -124,6 +124,17 @@ pip<span class="w"> </span>install<span class="w"> </span>-e<span class="w"> </s
 pytest<span class="w"> </span>-vvx
 </pre></div>
 </div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>As of <code class="docutils literal notranslate"><span class="pre">yadg-7.1</span></code>, symbolic links are used to de-duplicate data files in the test suite. To get the tests working on Windows, you may have to:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>make sure that <code class="docutils literal notranslate"><span class="pre">git</span> <span class="pre">config</span> <span class="pre">core.symlinks</span></code> returns <code class="docutils literal notranslate"><span class="pre">true</span></code>,</p></li>
+<li><p>make sure your user has <code class="docutils literal notranslate"><span class="pre">mklink</span></code> permissions (e.g. via enabling “Developer mode”)</p></li>
+</ul>
+</div></blockquote>
+<p>See <a class="reference external" href="https://stackoverflow.com/questions/5917249/git-symbolic-links-in-windows/59761201#59761201">this Stack Overflow thread</a> for further info.</p>
+</div>
 </section>
 
 
